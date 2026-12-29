@@ -1,0 +1,16 @@
+One Air 1.2.1 / MPC One Gen 1 / firmware 3.11
+
+Linux mac80211.ko and rtl8xxxu.ko are distributed under GNU GPL version 2,
+without warranty. See GPL-2.0.txt. Copyright and authorship notices for
+the Linux contributors, including Jes Sorensen and the mac80211 authors,
+are preserved in the enclosed source tree in the driver source download.
+No driver source edits. The build used an RT patch to arch/arm/Kconfig
+and include/linux/serial_8250.h prepared on 2026-12-16.
+
+Corresponding source and build scripts for the two Linux modules:
+https://github.com/TeamRainless/one-air/releases/download/v1.2.1/One-Air-3.11-driver-source.zip
+
+The separate Realtek firmware is redistributed unmodified in the installer.
+See Launchers/Enable Wi-Fi/firmware/LICENCE.rtlwifi_firmware.txt.
+The user-space plugin is closed source. See SDK-NOTICE.txt in the installer
+for the inMusic SDK notice.
